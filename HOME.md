@@ -4,4 +4,6 @@ Here is the plan for future updates and improvements for **ComfyUI Custom Node C
 
 ## 🚀 Upcoming Features
 
-- [ ] **Custom Color for Groups** 🎨
+- [x] **Custom Color for Groups**
+- [ ] **More favorite colors**
+- [ ] **Keybind to open the picker**
